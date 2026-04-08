@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brigitte Beauty &amp; Salt Spa | 10 Years in Beeston, Nottingham</title>
+    <meta name="description" content="Brigitte Beauty & Salt Spa - Trusted beauty salon in Beeston for 10 years. Beauty, SPMU, Laser, Facials, Himalayan Salt Room, Lashes, Nails. 72-74 Chilwell Road.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#8B7355;--primary-dark:#6B5740;--accent:#C9A96E;--secondary:#3D5A80;--dark:#1B1B1B;--light:#F8F5F0;--white:#FFF;--grey:#6B6B6B;--cream:#F0EBE3;--salt:#E8E0D4}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Lato',sans-serif;color:var(--dark);line-height:1.6}
+        h1,h2,h3{font-family:'Cormorant Garamond',serif}
+        nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(27,27,27,.95);backdrop-filter:blur(10px);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+        .nav-brand{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--accent);text-decoration:none;letter-spacing:1px}
+        .nav-links{display:flex;gap:2rem;list-style:none}
+        .nav-links a{text-decoration:none;color:rgba(255,255,255,.7);font-weight:300;font-size:.85rem;letter-spacing:1px;text-transform:uppercase;transition:color .3s}
+        .nav-links a:hover{color:var(--accent)}
+        .nav-cta{border:1px solid var(--accent);color:var(--accent)!important;padding:.5rem 1.2rem}
+        .hero{min-height:100vh;background:linear-gradient(135deg,var(--dark) 0%,#2A2318 50%,#1E1A14 100%);display:flex;align-items:center;padding:7rem 2rem 4rem;color:white;position:relative;overflow:hidden}
+        .hero::before{content:'';position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(201,169,110,.08) 0%,transparent 70%);top:-10%;right:-5%;border-radius:50%}
+        .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+        .hero h1{font-size:3.2rem;line-height:1.1;margin-bottom:1rem;font-weight:500}.hero h1 span{color:var(--accent)}
+        .hero-sub{font-size:1.05rem;opacity:.7;margin-bottom:1.5rem;max-width:460px;font-weight:300}
+        .est-badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(201,169,110,.3);padding:.5rem 1.2rem;font-size:.8rem;font-weight:300;letter-spacing:1px;color:var(--accent);margin-bottom:1.5rem}
+        .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+        .btn{display:inline-flex;align-items:center;gap:.5rem;padding:1rem 2.5rem;font-weight:400;text-decoration:none;transition:all .3s;border:none;cursor:pointer;font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
+        .btn-accent{background:var(--accent);color:var(--dark)}
+        .btn-accent:hover{background:#D4B87A}
+        .btn-ghost{border:1px solid rgba(255,255,255,.25);color:white;background:transparent}
+        .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+        .hero-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,169,110,.15);padding:2.5rem;text-align:center}
+        .hero-logo{width:100px;height:100px;margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center;font-size:3rem;font-family:'Cormorant Garamond',serif;color:var(--accent);font-weight:600;font-style:italic}
+        .hero-stat{display:flex;justify-content:center;gap:2rem;margin-top:1.5rem}
+        .stat{text-align:center}.stat-num{font-size:1.5rem;font-weight:700;color:var(--accent);font-family:'Cormorant Garamond',serif}.stat-label{font-size:.7rem;opacity:.5;letter-spacing:1px;text-transform:uppercase}
+        .services{padding:6rem 2rem;background:var(--white)}
+        .section-header{text-align:center;max-width:600px;margin:0 auto 4rem}
+        .section-header h2{font-size:2.5rem;margin-bottom:.6rem;font-weight:500}.section-header p{color:var(--grey);font-size:.95rem;font-weight:300}
+        .services-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+        .service-card{background:var(--light);padding:2rem 1.5rem;text-align:center;transition:transform .3s,box-shadow .3s;border:1px solid #eee}
+        .service-card:hover{transform:translateY(-5px);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+        .service-icon{font-size:2rem;margin-bottom:1rem}
+        .service-card h3{font-size:1.1rem;margin-bottom:.4rem;font-weight:500}.service-card p{color:var(--grey);font-size:.82rem;font-weight:300}
+        .salt{padding:6rem 2rem;background:var(--salt);text-align:center}
+        .salt h2{font-size:2.5rem;font-weight:500;margin-bottom:1rem}.salt p{color:var(--grey);max-width:600px;margin:0 auto;font-weight:300}
+        .salt-icon{font-size:4rem;margin-bottom:1rem}
+        .reviews{padding:6rem 2rem;background:var(--cream)}
+        .reviews-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+        .review-card{background:white;padding:2rem;position:relative;box-shadow:0 2px 15px rgba(0,0,0,.03)}
+        .review-card::before{content:'\201C';font-size:4rem;color:var(--accent);opacity:.2;position:absolute;top:.3rem;left:1rem;font-family:serif}
+        .review-stars{color:var(--accent);margin-bottom:.8rem;font-size:1rem}
+        .review-text{color:var(--grey);font-size:.88rem;margin-bottom:1rem;font-style:italic;font-weight:300}.reviewer{font-weight:700;font-size:.82rem}.reviewer span{color:var(--grey);font-weight:300}
+        .contact{padding:6rem 2rem;background:var(--dark);color:white}
+        .contact .section-header h2{color:white}.contact .section-header p{color:rgba(255,255,255,.4)}
+        .contact-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+        .contact-info{display:flex;flex-direction:column;gap:1.5rem}
+        .contact-item{display:flex;align-items:center;gap:1rem}
+        .contact-icon{width:44px;height:44px;border:1px solid rgba(201,169,110,.3);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+        .contact-item h4{font-size:.7rem;opacity:.4;margin-bottom:.1rem;font-weight:300;letter-spacing:1px;text-transform:uppercase}.contact-item p{font-size:.95rem;font-weight:400}
+        .contact-item a{color:white;text-decoration:none}.contact-item a:hover{color:var(--accent)}
+        .contact-map{background:rgba(255,255,255,.03);overflow:hidden;min-height:280px}
+        .contact-map iframe{width:100%;height:100%;border:0}
+        footer{background:#0A0A0A;color:rgba(255,255,255,.25);padding:2rem;text-align:center;font-size:.75rem;letter-spacing:1px}
+        footer a{color:var(--accent);text-decoration:none}
+        .mobile-menu-btn{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:white}
+        @media(max-width:768px){.nav-links{display:none}.mobile-menu-btn{display:block}.hero-inner{grid-template-columns:1fr;text-align:center}.hero h1{font-size:2.4rem}.hero-sub{margin:0 auto 1.5rem}.hero-btns{justify-content:center}.services-grid{grid-template-columns:repeat(2,1fr)}.reviews-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+<nav>
+    <a href="#" class="nav-brand">Brigitte Beauty</a>
+    <ul class="nav-links">
+        <li><a href="#services">Treatments</a></li>
+        <li><a href="#salt">Salt Spa</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+</nav>
+
+<section class="hero">
+    <div class="hero-inner">
+        <div>
+            <div class="est-badge">&#127942; Trusted in Beeston for 10 Years</div>
+            <h1>Beauty &amp; <span>Salt Spa</span></h1>
+            <p class="hero-sub">A trusted beauty salon in Beeston, Nottingham for over a decade. From beauty and aesthetics to our unique Himalayan Salt Room &mdash; we offer an experience like no other.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-accent">Book Your Visit</a>
+                <a href="#services" class="btn btn-ghost">Our Treatments</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="hero-logo">BB</div>
+            <h3 style="font-size:1.4rem;font-weight:500;">Brigitte Beauty &amp; Salt Spa</h3>
+            <p style="opacity:.5;margin-top:.3rem;font-size:.85rem;">72-74 Chilwell Road, Beeston</p>
+            <div class="hero-stat">
+                <div class="stat"><div class="stat-num">3.2K</div><div class="stat-label">Followers</div></div>
+                <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years</div></div>
+                <div class="stat"><div class="stat-num">98%</div><div class="stat-label">Recommended</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="section-header"><h2>Our Treatments</h2><p>A comprehensive range of beauty, aesthetics and wellness services.</p></div>
+    <div class="services-grid">
+        <div class="service-card"><div class="service-icon">&#10024;</div><h3>Facials</h3><p>Rejuvenating facials for all skin types.</p></div>
+        <div class="service-card"><div class="service-icon">&#128065;</div><h3>SPMU</h3><p>Semi-permanent makeup for effortless beauty.</p></div>
+        <div class="service-card"><div class="service-icon">&#128171;</div><h3>Laser</h3><p>Hair removal and tattoo removal.</p></div>
+        <div class="service-card"><div class="service-icon">&#127807;</div><h3>Waxing</h3><p>Full body waxing services.</p></div>
+        <div class="service-card"><div class="service-icon">&#128065;</div><h3>Lashes</h3><p>Extensions, lifts and tinting.</p></div>
+        <div class="service-card"><div class="service-icon">&#128133;</div><h3>Nails</h3><p>Gel, acrylics and nail art.</p></div>
+        <div class="service-card"><div class="service-icon">&#128095;</div><h3>Pedicure</h3><p>Luxury foot care and polish.</p></div>
+        <div class="service-card"><div class="service-icon">&#129506;</div><h3>Salt Room</h3><p>Himalayan salt therapy.</p></div>
+    </div>
+</section>
+
+<section class="salt" id="salt">
+    <div class="salt-icon">&#127788;</div>
+    <h2>Himalayan Salt Room</h2>
+    <p>Experience the healing power of Himalayan salt. Our unique salt room offers a deeply relaxing, therapeutic experience that can help with respiratory issues, skin conditions and stress relief. One of the few salt rooms in Nottinghamshire.</p>
+</section>
+
+<section class="reviews" id="reviews">
+    <div class="section-header"><h2>Client Testimonials</h2><p>98% recommended. 3,200+ followers. 10 years of trust.</p></div>
+    <div class="reviews-grid">
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Been coming to Brigitte for years. The salt room is incredible and the beauty treatments are always top quality. A real gem in Beeston."</p><div class="reviewer">Loyal Client <span>&bull; Facebook</span></div></div>
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Amazing salon with such a wide range of services. The SPMU was life-changing and the team are so professional. Highly recommend!"</p><div class="reviewer">Happy Client <span>&bull; Facebook</span></div></div>
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"The Himalayan Salt Room is unlike anything else in the area. Combined with a facial, it's the ultimate relaxation experience."</p><div class="reviewer">Regular Client <span>&bull; Facebook</span></div></div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-header"><h2>Visit Our Salon</h2><p>Book your appointment or salt room session.</p></div>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <div class="contact-item"><div class="contact-icon">&#128205;</div><div><h4>Address</h4><p>72-74 Chilwell Road, Beeston, Nottingham</p></div></div>
+            <div class="contact-item"><div class="contact-icon">&#128216;</div><div><h4>Facebook</h4><p><a href="https://www.facebook.com/BrigitteBeautySaltSpa" target="_blank">Brigitte Beauty &amp; Salt Spa</a></p></div></div>
+            <div class="contact-item"><div class="contact-icon">&#128172;</div><div><h4>WhatsApp / Message</h4><p><a href="https://m.me/BrigitteBeautySaltSpa" target="_blank">Send a Message</a></p></div></div>
+        </div>
+        <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2414!2d-1.21!3d52.93!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sChilwell+Road%2C+Beeston%2C+Nottingham!5e0!3m2!1sen!2suk!4v1" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Brigitte Beauty &amp; Salt Spa &bull; Est. 10+ Years &bull; Beeston, Nottingham</p>
+    <p style="margin-top:.4rem;">Website by <a href="https://innov8workflows.co.uk" target="_blank">Innov8 Workflows</a></p>
+</footer>
+</body>
+</html>
